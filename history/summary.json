@@ -6,12 +6,12 @@
     "slug": "rachit-kataria-portfolio",
     "status": "down",
     "uptime": "90.15%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "95.53%",
+    "uptimeDay": "89.92%",
+    "uptimeWeek": "98.56%",
+    "uptimeMonth": "99.67%",
+    "uptimeYear": "95.50%",
     "time": 770,
-    "timeDay": 636,
+    "timeDay": 713,
     "timeWeek": 717,
     "timeMonth": 668,
     "timeYear": 733,
@@ -41,7 +41,7 @@
       "2026-08-23": 510,
       "2026-09-21": 211,
       "2026-09-22": 210,
-      "2026-11-29": 0
+      "2026-11-29": 145
     }
   },
   {
@@ -61,7 +61,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-11-29": 202,
+      "2026-11-29": 347,
       "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 1440,
