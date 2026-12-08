@@ -5,16 +5,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/rachitkataria.co.in.ico",
     "slug": "rachit-kataria-portfolio",
     "status": "up",
-    "uptime": "89.94%",
+    "uptime": "89.95%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "39.94%",
+    "uptimeWeek": "56.32%",
     "uptimeMonth": "82.47%",
     "uptimeYear": "94.07%",
     "time": 770,
-    "timeDay": 819,
-    "timeWeek": 533,
-    "timeMonth": 624,
-    "timeYear": 731,
+    "timeDay": 689,
+    "timeWeek": 552,
+    "timeMonth": 631,
+    "timeYear": 732,
     "dailyMinutesDown": {
       "2026-01-11": 34,
       "2026-02-24": 1266,
@@ -55,7 +55,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "pet-project",
     "status": "down",
-    "uptime": "37.32%",
+    "uptime": "37.30%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -66,7 +66,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-07": 386,
+      "2026-12-08": 597,
+      "2026-12-07": 1440,
       "2026-12-06": 1440,
       "2026-12-05": 1440,
       "2026-12-04": 1440,
@@ -429,8 +430,7 @@
       "2025-12-12": 1440,
       "2025-12-11": 1440,
       "2025-12-10": 1440,
-      "2025-12-09": 1440,
-      "2025-12-08": 1440
+      "2025-12-09": 1440
     }
   }
 ]
