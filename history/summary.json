@@ -8,13 +8,13 @@
     "uptime": "90.06%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "89.34%",
+    "uptimeMonth": "92.55%",
     "uptimeYear": "94.07%",
-    "time": 737,
-    "timeDay": 617,
-    "timeWeek": 641,
-    "timeMonth": 617,
-    "timeYear": 743,
+    "time": 738,
+    "timeDay": 715,
+    "timeWeek": 631,
+    "timeMonth": 622,
+    "timeYear": 744,
     "dailyMinutesDown": {
       "2026-01-11": 34,
       "2026-02-24": 1266,
@@ -55,7 +55,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "pet-project",
     "status": "down",
-    "uptime": "36.90%",
+    "uptime": "36.88%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -66,7 +66,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2027-01-01": 332,
+      "2027-01-02": 298,
+      "2027-01-01": 1440,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -429,8 +430,7 @@
       "2026-01-06": 1440,
       "2026-01-05": 1440,
       "2026-01-04": 1440,
-      "2026-01-03": 1440,
-      "2026-01-02": 1440
+      "2026-01-03": 1440
     }
   }
 ]
